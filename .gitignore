@@ -1,0 +1,30 @@
+# Secrets
+.env
+voices.json
+
+# Caches & output
+cache/
+output/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local assets
+assets/brainrot/*.mp4
+to_post/
+yt_upload_log.csv
+yt_shorts_manifest.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Packaging
+*.egg-info/
+build/
+dist/

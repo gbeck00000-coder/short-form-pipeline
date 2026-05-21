@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "short-form-pipeline"
+version = "0.1.0"
+description = "Automated TikTok / YouTube Shorts pipeline: script to published video."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = [
+    "elevenlabs>=1.0",
+    "pillow>=10.0",
+    "google-api-python-client>=2.0",
+    "google-auth-httplib2>=0.2",
+    "google-auth-oauthlib>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "ruff>=0.1",
+]
+
+[project.scripts]
+sfp-generate = "short_form_pipeline.generate:main"
+sfp-batch = "short_form_pipeline.batch:main"
+sfp-upload = "short_form_pipeline.youtube_upload:main"
+sfp-batch-upload = "short_form_pipeline.batch_upload:main"
+
+[tool.setuptools.packages.find]
+include = ["short_form_pipeline*"]
