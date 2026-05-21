@@ -1,4 +1,4 @@
-# short-form-pipeline
+# viral-video-pipeline
 
 Automated TikTok / YouTube Shorts pipeline. Script → published video in ~90 seconds, fully unattended.
 
